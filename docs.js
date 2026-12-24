@@ -15,7 +15,7 @@ function firstNum(list,T){for(const r of list){const m=r.exec(T);if(m)return NUM
 
 function parseDoc(pages){
   const L=pages.flatMap(groupLinesA),T=L.join("\n"),J=L.join(" "),t=r=>r.test(T),d={};
-  d.vendor=t(/SPX Express/)?"SPX":t(/Shopee (?:\(Thailand\)|International)/)?"Shopee":t(/Lazada (Express )?Limited/)?"Lazada":t(/TikTok Shop|Thai Happy|Creator name/)?"TikTok":"";
+  d.vendor=t(/SPX Express/)?"SPX":t(/Shopee (?:\(Thailand\)|International)/)?"Shopee":t(/Lazada (Express )?Limited/)?"Lazada":t(/TikTok Shop|Thai Happy|Creator name|TikTok Pte/)?"TikTok":"";
   const sign=t(/^CREDIT NOTE$/m)?-1:1;
   let m=/\bNo\.\s+([A-Z][A-Z0-9]*-\d{5}-\d{6}-\d{7})/.exec(T);
   let wrapped=m?m[1]:"";
@@ -217,4 +217,4 @@ function buildShpWorkbook(list){
   });
   styleSheet(sm,[18,14,12,14,14,20,14,26],[4,5,6,7,8],[3]);styleSheet(ad,[18,14,12,44,14],[5],[3]);
   return wb;
-}
+}

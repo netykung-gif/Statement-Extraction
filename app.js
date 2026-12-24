@@ -276,7 +276,7 @@ const moneyLoader=(()=>{
 
 const GROUPS=[
   {g:"💰 รายได้",items:[{n:"Shopee",k:"shp"},{n:"Lazada",k:"lzd"}]},
-  {g:"🧾 ค่าใช้จ่าย",items:[{n:"Shopee / SPX",k:"exp",v:["Shopee","SPX"]},{n:"Lazada",k:"exp",v:["Lazada"]},{n:"TikTok",k:"exp",v:["TikTok"]}]},
+  {g:"🧾 ค่าใช้จ่าย",items:[{n:"Shopee / SPX",k:"exp",v:["Shopee","SPX"]},{n:"Lazada",k:"exp",v:["Lazada"]},{n:"TikTok",k:"exp",v:["TikTok","TikTok Inter"]}]},
   {g:"🏦 สเตทเมนต์",items:[{n:"Vertical Krungthai",k:"stmt",p:0},{n:"Horizontal Krungthai",k:"stmt",p:2},{n:"กสิกรไทย",k:"stmt",p:1}]}
 ];
 let sel=[1,0],docs=[],lzdRes=null,shpRes=[];
